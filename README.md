@@ -1,6 +1,6 @@
 # SponsyBot
 
-SponsyBot is an event sponsorship workspace built with FastAPI, vanilla HTML/CSS/JavaScript, MySQL, and provider SDKs for Gemini, Tavily, Groq, and Hunter.io.
+SponsyBot is a website for searching sponsors for your particular event and get their contact info, it also automate the emails based on your events need and keep a follow up routine.
 
 ## What is included
 
